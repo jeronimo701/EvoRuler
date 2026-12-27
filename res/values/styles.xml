@@ -1,0 +1,9 @@
+<resources>
+ <style name="EvoGlassDialog" parent="@android:style/Theme.Material.Dialog.NoActionBar">
+  <item name="android:colorAccent">#ffbf43</item>
+  <item name="android:windowBackground">@android:color/transparent</item>
+  <item name="android:windowNoTitle">true</item>
+  <item name="android:textColorPrimary">#f4f4f4</item>
+  <item name="android:textColorSecondary">#bdbfc3</item>
+ </style>
+</resources>

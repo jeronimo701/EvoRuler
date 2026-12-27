@@ -1,0 +1,11 @@
+build/
+dist/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.dpapi
+.env
+local.properties
